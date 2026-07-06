@@ -327,9 +327,10 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     const standardSlots = [
-        '09:00 AM', '10:00 AM', '11:00 AM', 
-        '12:00 PM', '01:00 PM', '02:00 PM', 
-        '03:00 PM', '04:00 PM', '05:00 PM', '06:00 PM'
+        '09:30 AM', '10:30 AM', '11:30 AM', 
+        '12:30 PM', '01:30 PM', '02:30 PM', 
+        '03:30 PM', '04:30 PM', '05:30 PM', 
+        '06:30 PM', '07:30 PM', '08:30 PM'
     ];
 
     // Fetch occupied slots from backend API and render slot grid
@@ -431,11 +432,19 @@ document.addEventListener('DOMContentLoaded', () => {
 
 Looking forward to my session! ✨`;
 
-                // Uses wa.me link with prefilled text so user can send it to any contact (salon or themselves)
-                whatsappShareBtn.href = `https://wa.me/?text=${encodeURIComponent(waMessage)}`;
+                // Direct WhatsApp URL to the owner's number (+91 82108 06437)
+                const waUrl = `https://wa.me/918210806437?text=${encodeURIComponent(waMessage)}`;
+                whatsappShareBtn.href = waUrl;
 
                 // Open modal
                 confirmationModal.classList.add('active');
+
+                // Automatically open WhatsApp in a new tab
+                try {
+                    window.open(waUrl, '_blank');
+                } catch (e) {
+                    console.warn("Popup blocker prevented automatic WhatsApp redirection. Fallback to modal button.");
+                }
 
                 // Reset form
                 appointmentForm.reset();
