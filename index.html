@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rounak Beauty Salon | Luxury Ladies Salon & Booking</title>
+    <meta name="description" content="Experience premium beauty care at Rounak Beauty Salon. Book online for hair styling, bridal makeup, nail art, and organic skincare treatments. Elevate your glow.">
+    <meta name="keywords" content="ladies salon, beauty salon, salon booking, hair styling, bridal makeup, nail art, facial treatment, Rounak salon">
+    <meta name="author" content="Rounak Beauty Salon">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Leaflet Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    
+    <!-- Flatpickr Calendar CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Top Info Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="top-bar-item">
+                <i class="fa-solid fa-phone"></i> <span>+91 82108 06437</span>
+            </div>
+            <div class="top-bar-item">
+                <i class="fa-solid fa-location-dot"></i> <span>Near Moubhandar Post Office, Moubhandar, Ghatsila</span>
+            </div>
+            <div class="top-bar-item">
+                <i class="fa-solid fa-clock"></i> <span>Mon - Sat: 9:00 AM - 8:00 PM</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <img src="images/logo.jpg" alt="Rounak Beauty Salon Logo" class="logo-img">
+                <span class="logo-text"><span class="logo-accent">Rounak</span> Beauty Salon</span>
+            </a>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="nav-toggle" aria-label="toggle navigation" id="navToggle">
+                <span class="hamburger"></span>
+            </button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#booking" class="nav-link">Book Online</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <a href="#booking" class="btn btn-primary nav-cta">Book Now</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Premium Ladies Salon & Spa</span>
+                <h1 class="hero-title">Reveal Your <span class="text-glow">Radiant Glow</span> & Natural Elegance</h1>
+                <p class="hero-text">Step into a sanctuary of luxury and style. Our professional stylists and therapists are dedicated to crafting a personalized experience that elevates your outer beauty and inner peace.</p>
+                <div class="hero-actions">
+                    <a href="#booking" class="btn btn-primary btn-lg">Book Appointment <i class="fa-solid fa-calendar-days"></i></a>
+                    <a href="#services" class="btn btn-secondary btn-lg">Explore Services</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Floating Features -->
+        <div class="hero-features">
+            <div class="container hero-features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h3>Expert Stylists</h3>
+                    <p>Highly trained international professionals</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-spa"></i></div>
+                    <h3>Premium Products</h3>
+                    <p>100% organic and luxury skincare brands</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-heart"></i></div>
+                    <h3>Relaxing Ambiance</h3>
+                    <p>A peaceful getaway from the busy city life</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="grid grid-2">
+                <div class="about-image-wrapper">
+                    <div class="about-image-border"></div>
+                    <img src="images/about_salon.png" alt="Rounak Beauty Salon Products" class="about-image">
+                    <div class="about-badge">
+                        <span class="badge-number">12+</span>
+                        <span class="badge-text">Years of Excellence</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-subtitle">Our Philosophy</span>
+                    <h2 class="section-title">Where Luxury Meets Personalized Artistry</h2>
+                    <p class="about-p">Founded with the vision of offering high-end, tailored beauty services, Rounak Beauty Salon has become the premier luxury destination for ladies looking to revitalize and pamper themselves. We believe beauty is unique to every woman; our mission is to unveil and accentuate your signature charm.</p>
+                    <p class="about-p">We curate only the finest organic serums, high-performance styling products, and cutting-edge treatments to ensure your skin and hair receive the deep nourishment they deserve. Join us for a world-class salon experience designed around you.</p>
+                    
+                    <ul class="about-list">
+                        <li><i class="fa-solid fa-circle-check"></i> Standardized hygiene & safety protocols</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Custom bridal and make-over consultations</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Refreshing complimentary beverages</li>
+                    </ul>
+                    
+                    <div class="about-founder">
+                        <div class="founder-info">
+                            <h4>Rajni Kaur</h4>
+                            <span>Founder & Master Stylist</span>
+                        </div>
+                        <div class="signature">Rajni Kaur</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Our Menu</span>
+                <h2 class="section-title">Exquisite Salon Treatments</h2>
+                <p class="section-desc">From vibrant hair color transformations to soothing facials and detailed nail art, choose from our premium offerings designed to pamper.</p>
+            </div>
+            
+            <div class="services-tabs">
+                <button class="service-tab-btn active" data-category="hair">Hair Care</button>
+                <button class="service-tab-btn" data-category="skin">Facial & Skincare</button>
+                <button class="service-tab-btn" data-category="waxing">Threading & Waxing</button>
+                <button class="service-tab-btn" data-category="handfoot">Hand & Foot Care</button>
+                <button class="service-tab-btn" data-category="makeup">Makeup & Bridal</button>
+            </div>
+            
+            <!-- Hair Care Services -->
+            <div class="services-container active" id="service-hair">
+                <div class="grid grid-2">
+                    <div class="service-menu-list">
+                        <h4 class="service-category-title">Hair Cuts & Styling</h4>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Basic Cuts</h3>
+                                <span class="service-item-price">Rs. 100+</span>
+                            </div>
+                            <p class="service-item-desc">Straight Cut, Light U, Deep U, or V Cut precision styles.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Basic Cuts (Straight, U, V Cut) (Rs. 100+)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Advance Cuts</h3>
+                                <span class="service-item-price">Rs. 350+</span>
+                            </div>
+                            <p class="service-item-desc">2 Step, 3 Step, Layer, Butterfly, Wolf, Advance layer, or Sequence Layer.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Advance Cuts (Layer, Butterfly, Wolf, etc.) (Rs. 350+)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Hair Wash & Blow Dry</h3>
+                                <span class="service-item-price">Rs. 250</span>
+                            </div>
+                            <p class="service-item-desc">Refreshing wash, conditioning, and classic blowout styling.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Hair Wash & Blow Dry (Rs. 250)">Select Service</button>
+                        </div>
+
+                        <h4 class="service-category-title" style="margin-top: 30px;">Hair Spa & Smoothening</h4>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Normal Hair Spa</h3>
+                                <span class="service-item-price">Rs. 650+</span>
+                            </div>
+                            <p class="service-item-desc">Nourishing hair mask with gentle massage and steam care.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Normal Hair Spa (Rs. 650+)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Advance Hair Spa</h3>
+                                <span class="service-item-price">Rs. 1100 - 1999</span>
+                            </div>
+                            <p class="service-item-desc">Custom treatments for dandruff, frizzy, dry hair, thermal spa, or keratin spa.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Advance Hair Spa (Dandruff, Frizzy, Keratin) (Rs. 1100 - 1999)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Hair Smoothening</h3>
+                                <span class="service-item-price">Rs. 3000+</span>
+                            </div>
+                            <p class="service-item-desc">Intense chemical straightening for sleek, frizz-free hair.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Hair Smoothening (Rs. 3000+)">Select Service</button>
+                        </div>
+                    </div>
+                    <div class="service-menu-list">
+                        <h4 class="service-category-title">Hair Treatments</h4>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Keratin Treatment</h3>
+                                <span class="service-item-price">Rs. 3000+</span>
+                            </div>
+                            <p class="service-item-desc">Deep protein reconstruction. Price varies according to length.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Keratin Treatment (Rs. 3000+)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Botox Treatment</h3>
+                                <span class="service-item-price">Rs. 4500+</span>
+                            </div>
+                            <p class="service-item-desc">Anti-aging deep conditioning filler. Price varies according to length.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Botox Treatment (Rs. 4500+)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Shine Treatment</h3>
+                                <span class="service-item-price">Rs. 3500</span>
+                            </div>
+                            <p class="service-item-desc">Glossy shine overlay to boost hair color vibrancy and texture.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Shine Treatment (Rs. 3500)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Nanoplastia</h3>
+                                <span class="service-item-price">Rs. 5500+</span>
+                            </div>
+                            <p class="service-item-desc">Premium amino-acid hair restoration and straightening therapy.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Nanoplastia (Rs. 5500+)">Select Service</button>
+                        </div>
+
+                        <h4 class="service-category-title" style="margin-top: 30px;">Hair Coloring</h4>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Global Color</h3>
+                                <span class="service-item-price">Rs. 2500</span>
+                            </div>
+                            <p class="service-item-desc">Full global hair coloring with high-quality ammonia-free dyes.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Global Color (Rs. 2500)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Root Touchup</h3>
+                                <span class="service-item-price">Rs. 550</span>
+                            </div>
+                            <p class="service-item-desc">Quick root coloring to touch up gray growth.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Root Touchup (Rs. 550)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Fashion Hair Color</h3>
+                                <span class="service-item-price">Rs. 3500</span>
+                            </div>
+                            <p class="service-item-desc">Vibrant fashion colors (blues, reds, pastels) with pre-bleach prep.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Fashion Hair Color (Rs. 3500)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Highlights</h3>
+                                <span class="service-item-price">Rs. 200 / strip</span>
+                            </div>
+                            <p class="service-item-desc">Price calculated per strip. Custom tones according to hair type.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Highlights (Per Strip Rs. 200)">Select Service</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Facial & Skincare Services -->
+            <div class="services-container" id="service-skin">
+                <div class="grid grid-2">
+                    <div class="service-menu-list">
+                        <h4 class="service-category-title">Facials & Clean Ups</h4>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Clean Up</h3>
+                                <span class="service-item-price">Rs. 350</span>
+                            </div>
+                            <p class="service-item-desc">Basic pore cleansing, extraction, and soothing facial massage.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Clean Up (Rs. 350)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">D Tan Clean Up</h3>
+                                <span class="service-item-price">Rs. 450</span>
+                            </div>
+                            <p class="service-item-desc">De-tan wrap followed by deep pore clean up for tan removal.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="D Tan Clean Up (Rs. 450)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Mini Facial</h3>
+                                <span class="service-item-price">Rs. 650</span>
+                            </div>
+                            <p class="service-item-desc">Quick hydrating mask, scrub, and massage for an instant glow.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Mini Facial (Rs. 650)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Normal Facial</h3>
+                                <span class="service-item-price">Rs. 550</span>
+                            </div>
+                            <p class="service-item-desc">Standard facial treatment to restore skin hydration and health.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Normal Facial (Rs. 550)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Advance Facial</h3>
+                                <span class="service-item-price">Rs. 1100 - 1999</span>
+                            </div>
+                            <p class="service-item-desc">Premium facials tailored to anti-pigmentation, glow, or hydration.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Advance Facial (Rs. 1100 - 1999)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Hydra Facial (Basic)</h3>
+                                <span class="service-item-price">Rs. 1500</span>
+                            </div>
+                            <p class="service-item-desc">Vacuum-assisted deep hydration, cleansing, and extraction.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Hydra Facial (Basic) (Rs. 1500)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Hydra Facial (Advance)</h3>
+                                <span class="service-item-price">Rs. 1800 - 3500</span>
+                            </div>
+                            <p class="service-item-desc">Multi-step advanced hydra dermabrasion with custom serums.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Hydra Facial (Advance) (Rs. 1800 - 3500)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Ice & Fire Facial</h3>
+                                <span class="service-item-price">Rs. 2100</span>
+                            </div>
+                            <p class="service-item-desc">Resurfacing treatment utilizing hot and cold skin sensations for cell renewal.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Ice & Fire Facial (Rs. 2100)">Select Service</button>
+                        </div>
+                    </div>
+                    <div class="service-menu-list">
+                        <h4 class="service-category-title">Skin Treatments</h4>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Anti Aging Treatment</h3>
+                                <span class="service-item-price">Rs. 2000 / sit</span>
+                            </div>
+                            <p class="service-item-desc">Professional firming and anti-wrinkle care (price per sitting).</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Anti Aging Treatment (Rs. 2000 per sitting)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Pigmentation Treatment</h3>
+                                <span class="service-item-price">Rs. 1500 / sit</span>
+                            </div>
+                            <p class="service-item-desc">Targeting dark spots (price per sitting). Recommended within 20 days.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Pigmentation Treatment (Rs. 1500 per sitting)">Select Service</button>
+                        </div>
+
+                        <h4 class="service-category-title" style="margin-top: 30px;">Peeling</h4>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Yellow Peel</h3>
+                                <span class="service-item-price">Rs. 2000 / sit</span>
+                            </div>
+                            <p class="service-item-desc">Retinol peel targeting spots, fine lines, and blemishes (per sitting).</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Yellow Peel (Rs. 2000 per sitting)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">TCA Peel</h3>
+                                <span class="service-item-price">Rs. 1000 / sit</span>
+                            </div>
+                            <p class="service-item-desc">Deep chemical peel for body parts (neck, elbow & knee) (per sitting).</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="TCA Peel (For neck, elbow, knee) (Rs. 1000 per sitting)">Select Service</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Threading & Waxing Services -->
+            <div class="services-container" id="service-waxing">
+                <div class="grid grid-2">
+                    <div class="service-menu-list">
+                        <h4 class="service-category-title">Threading</h4>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Eyebrow Threading</h3>
+                                <span class="service-item-price">Rs. 40</span>
+                            </div>
+                            <p class="service-item-desc">Precision eyebrow shaping using sanitary thread.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Eyebrow Threading (Rs. 40)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Eyebrow with Upper Lips & Forehead</h3>
+                                <span class="service-item-price">Rs. 50</span>
+                            </div>
+                            <p class="service-item-desc">Complete front face threading package.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Eyebrow with Upper Lips, Forehead (Rs. 50)">Select Service</button>
+                        </div>
+
+                        <h4 class="service-category-title" style="margin-top: 30px;">Normal Waxing</h4>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Full Hand Waxing</h3>
+                                <span class="service-item-price">Rs. 350</span>
+                            </div>
+                            <p class="service-item-desc">Classic honey/sugar wax for complete arms.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Full Hand Waxing (Rs. 350)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Under arms Waxing</h3>
+                                <span class="service-item-price">Rs. 100</span>
+                            </div>
+                            <p class="service-item-desc">Quick, gentle underarm hair removal.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Under arms Waxing (Rs. 100)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Half Leg Waxing</h3>
+                                <span class="service-item-price">Rs. 350</span>
+                            </div>
+                            <p class="service-item-desc">Classic leg waxing from knees down.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Half Leg Waxing (Rs. 350)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Full Leg Waxing</h3>
+                                <span class="service-item-price">Rs. 550</span>
+                            </div>
+                            <p class="service-item-desc">Complete honey/sugar leg waxing.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Full Leg Waxing (Rs. 550)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Full Face Waxing</h3>
+                                <span class="service-item-price">Rs. 200</span>
+                            </div>
+                            <p class="service-item-desc">Complete face waxing for facial hair removal.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Full Face Waxing (Rs. 200)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Upper Lips & Chin Waxing</h3>
+                                <span class="service-item-price">Rs. 80</span>
+                            </div>
+                            <p class="service-item-desc">Quick wax for upper lip and chin hair removal.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Upper Lips & Chin Waxing (Rs. 80)">Select Service</button>
+                        </div>
+                    </div>
+                    <div class="service-menu-list">
+                        <h4 class="service-category-title">Premium Waxing</h4>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Rica Wax (Full Hand)</h3>
+                                <span class="service-item-price">Rs. 450</span>
+                            </div>
+                            <p class="service-item-desc">Premium lipid-soluble Rica wax for smooth, pain-free arm hair removal.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Rica Wax (Full Hand) (Rs. 450)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Korean Wax (Full Hand)</h3>
+                                <span class="service-item-price">Rs. 550</span>
+                            </div>
+                            <p class="service-item-desc">Advanced moisturizing Korean wax formula for extra soft hands.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Korean Wax (Full Hand) (Rs. 550)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Rica Full Leg Waxing</h3>
+                                <span class="service-item-price">Rs. 850</span>
+                            </div>
+                            <p class="service-item-desc">Premium Rica wax for complete leg hair removal.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Rica Full Leg Waxing (Rs. 850)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Korean Full Leg Waxing</h3>
+                                <span class="service-item-price">Rs. 950</span>
+                            </div>
+                            <p class="service-item-desc">Premium Korean wax for complete leg hair removal.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Korean Full Leg Waxing (Rs. 950)">Select Service</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hand & Foot Care Services -->
+            <div class="services-container" id="service-handfoot">
+                <div class="grid grid-2">
+                    <div class="service-menu-list">
+                        <h4 class="service-category-title">Manicure & Pedicure</h4>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Manicure</h3>
+                                <span class="service-item-price">Rs. 450</span>
+                            </div>
+                            <p class="service-item-desc">Exfoliation, massage, nail shaping, and premium polish.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Manicure (Rs. 450)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Pedicure</h3>
+                                <span class="service-item-price">Rs. 550</span>
+                            </div>
+                            <p class="service-item-desc">Soothing foot bath, exfoliation, massage, and nail care.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Pedicure (Rs. 550)">Select Service</button>
+                        </div>
+                    </div>
+                    <div class="service-menu-list">
+                        <h4 class="service-category-title">Body Polishing</h4>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Hand Polishing</h3>
+                                <span class="service-item-price">Rs. 550</span>
+                            </div>
+                            <p class="service-item-desc">Exfoliating scrub and skin-brightening polishing cream for hands.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Hand Polishing (Rs. 550)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Leg Polishing</h3>
+                                <span class="service-item-price">Rs. 550</span>
+                            </div>
+                            <p class="service-item-desc">Exfoliating scrub and skin-brightening polishing cream for legs.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Leg Polishing (Rs. 550)">Select Service</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Makeup & Bridal Services -->
+            <div class="services-container" id="service-makeup">
+                <div class="grid grid-2">
+                    <div class="service-menu-list">
+                        <h4 class="service-category-title">Makeup & Styling</h4>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Light Makeup</h3>
+                                <span class="service-item-price">Rs. 1100</span>
+                            </div>
+                            <p class="service-item-desc">Subtle glow makeup, perfect for daytime gatherings.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Light Makeup (Rs. 1100)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Party Makeup</h3>
+                                <span class="service-item-price">Rs. 1500</span>
+                            </div>
+                            <p class="service-item-desc">Glamorous party makeup with full face base and lash enhancements.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Party Makeup (Rs. 1500)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Engagement Makeup</h3>
+                                <span class="service-item-price">Rs. 3500</span>
+                            </div>
+                            <p class="service-item-desc">Bridal-quality lighter engagement look, long-wear and camera-ready.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Engagement Makeup (Rs. 3500)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">HD Makeup</h3>
+                                <span class="service-item-price">Rs. 8500</span>
+                            </div>
+                            <p class="service-item-desc">Flawless, high-definition makeup with matte primers and precision contouring.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="HD Makeup (Rs. 8500)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Bridal Makeup</h3>
+                                <span class="service-item-price">Rs. 6000 - 15000</span>
+                            </div>
+                            <p class="service-item-desc">Exquisite full bridal makeup package (HD/Airbrush styles options).</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Bridal Makeup (Rs. 6000 - 15000)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Reception Makeup</h3>
+                                <span class="service-item-price">Rs. 5000 - 15000</span>
+                            </div>
+                            <p class="service-item-desc">Glamorous post-wedding reception look with full hair and draping.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Reception Makeup (Rs. 5000 - 15000)">Select Service</button>
+                        </div>
+                    </div>
+                    <div class="service-menu-list">
+                        <h4 class="service-category-title">Bridal Packages</h4>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Silver Package</h3>
+                                <span class="service-item-price">Rs. 9500</span>
+                            </div>
+                            <p class="service-item-desc">Includes: Clean Up, Waxing (Half Hand & Leg), Threading, Manicure & Pedicure.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Silver Bridal Package (Rs. 9500)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Gold Package</h3>
+                                <span class="service-item-price">Rs. 15000</span>
+                            </div>
+                            <p class="service-item-desc">Includes: Facial, Hair Spa, Waxing (Full Hand & Leg), Threading, Manicure & Pedicure.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Gold Bridal Package (Rs. 15000)">Select Service</button>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-item-header">
+                                <h3 class="service-item-title">Diamond Package</h3>
+                                <span class="service-item-price">Rs. 25000</span>
+                            </div>
+                            <p class="service-item-desc">Includes: Premium Facial, Hair Treatment, Full Grooming, Manicure & Pedicure, HD Bridal Makeup.</p>
+                            <button class="btn btn-outline btn-sm select-service-btn" data-service="Diamond Bridal Package (Rs. 25000)">Select Service</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Our Work</span>
+                <h2 class="section-title">Visual Elegance Gallery</h2>
+                <p class="section-desc">Browse through stunning results and real makeovers crafted by the talented stylists at Rounak Salon.</p>
+            </div>
+            
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All Styles</button>
+                <button class="filter-btn" data-filter="hair">Hair</button>
+                <button class="filter-btn" data-filter="makeup">Makeup</button>
+                <button class="filter-btn" data-filter="nails">Nail Art</button>
+                <button class="filter-btn" data-filter="skin">Skincare</button>
+            </div>
+            
+            <div class="portfolio-grid" id="portfolioGrid">
+                <!-- Hair Item -->
+                <div class="portfolio-item" data-category="hair">
+                    <img src="images/portfolio_hair.png" alt="Balayage & Waves Styling" class="portfolio-img">
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Hair Color</span>
+                        <h4>Couture Balayage & Waves</h4>
+                        <a href="#booking" class="portfolio-link"><i class="fa-solid fa-arrow-right"></i> Book Style</a>
+                    </div>
+                </div>
+                <!-- Makeup Item -->
+                <div class="portfolio-item" data-category="makeup">
+                    <img src="images/portfolio_makeup.png" alt="Bridal Glow Makeup" class="portfolio-img">
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Makeup</span>
+                        <h4>Royal Bridal Glow Makeover</h4>
+                        <a href="#booking" class="portfolio-link"><i class="fa-solid fa-arrow-right"></i> Book Style</a>
+                    </div>
+                </div>
+                <!-- Nails Item -->
+                <div class="portfolio-item" data-category="nails">
+                    <img src="images/portfolio_nails.png" alt="Chic Rose Gold Gel Nails" class="portfolio-img">
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Nails</span>
+                        <h4>Rose Gold Metallic Nail Art</h4>
+                        <a href="#booking" class="portfolio-link"><i class="fa-solid fa-arrow-right"></i> Book Style</a>
+                    </div>
+                </div>
+                <!-- Skincare Item -->
+                <div class="portfolio-item" data-category="skin">
+                    <img src="images/portfolio_skin.png" alt="Radiance Facial Skin Care" class="portfolio-img">
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Skincare</span>
+                        <h4>24K Gold Premium Facial Glow</h4>
+                        <a href="#booking" class="portfolio-link"><i class="fa-solid fa-arrow-right"></i> Book Style</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking-section section-padding">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="grid grid-2-wide">
+                    <!-- Left: Booking Info & Existing Bookings Search -->
+                    <div class="booking-info-panel">
+                        <span class="section-subtitle gold-text">Seamless Experience</span>
+                        <h2 class="section-title text-light">Reserve Your Salon Experience</h2>
+                        <p class="text-muted">Select your preferred salon therapy, calendar date, and convenient time slot. Our online booking system automatically schedules you and reserves the specialist.</p>
+                        
+                        <div class="salon-commitments">
+                            <div class="commitment-item">
+                                <div class="com-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                                <div>
+                                    <h5>No Waiting Policy</h5>
+                                    <p>Your time slot is completely reserved. Zero waiting delays.</p>
+                                </div>
+                            </div>
+                            <div class="commitment-item">
+                                <div class="com-icon"><i class="fa-solid fa-circle-xmark"></i></div>
+                                <div>
+                                    <h5>Free Cancellations</h5>
+                                    <p>Cancel or reschedule online up to 2 hours before your slot.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Check Existing Bookings Card -->
+                        <div class="check-bookings-card">
+                            <h4><i class="fa-solid fa-magnifying-glass"></i> Manage Your Appointments</h4>
+                            <p>Enter your phone number to check, reschedule, or cancel your upcoming beauty visits.</p>
+                            <div class="search-booking-form">
+                                <input type="tel" id="searchPhone" placeholder="Enter Phone (e.g. +1 555 890)" class="form-control">
+                                <button class="btn btn-primary btn-sm" id="searchBookingBtn">Find Bookings</button>
+                            </div>
+                            <div id="searchResults" class="search-results-list"></div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Dynamic Booking Form -->
+                    <div class="booking-form-card">
+                        <div class="booking-form-header">
+                            <h3>Online Booking</h3>
+                            <p>Fill out the form below to secure your beauty slot</p>
+                        </div>
+                        
+                        <form id="appointmentForm" class="appointment-form">
+                            <!-- Treatment Type Selection -->
+                            <div class="form-group">
+                                <label for="bookingType">Select Treatment Type</label>
+                                <select id="bookingType" class="form-control" required>
+                                    <option value="" disabled selected>Choose a type...</option>
+                                    <option value="hair">Hair Care</option>
+                                    <option value="skin">Facial & Skincare</option>
+                                    <option value="waxing">Threading & Waxing</option>
+                                    <option value="handfoot">Hand & Foot Care</option>
+                                    <option value="makeup">Makeup & Bridal</option>
+                                </select>
+                            </div>
+
+                            <!-- Service Selection -->
+                            <div class="form-group">
+                                <label for="bookingService">Select Treatment</label>
+                                <select id="bookingService" class="form-control" required disabled>
+                                    <option value="" disabled selected>Choose treatment type first...</option>
+                                </select>
+                            </div>
+
+                            <!-- Date Selection (Calendar picker) -->
+                            <div class="form-group">
+                                <label for="bookingDate"><i class="fa-regular fa-calendar-days"></i> Preferred Date</label>
+                                <input type="date" id="bookingDate" class="form-control" style="cursor: pointer;" required>
+                            </div>
+
+                            <!-- Dynamic Time Slots Picker -->
+                            <div class="form-group">
+                                <label>Available Time Slots <span class="label-helper">(Please select a date first)</span></label>
+                                <div class="time-slots-grid" id="timeSlotsGrid">
+                                    <div class="time-slot-placeholder">Select a date to see available timings</div>
+                                </div>
+                                <input type="hidden" id="selectedTime" required>
+                            </div>
+
+                            <!-- User Personal Info -->
+                            <div class="form-row">
+                                <div class="form-group col-6">
+                                    <label for="clientName">Full Name</label>
+                                    <input type="text" id="clientName" placeholder="Your Name" class="form-control" required>
+                                </div>
+                                <div class="form-group col-6">
+                                    <label for="clientPhone">Phone Number</label>
+                                    <input type="tel" id="clientPhone" placeholder="+1 (555) 000-0000" class="form-control" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="clientEmail">Email Address</label>
+                                <input type="email" id="clientEmail" placeholder="yourname@gmail.com" class="form-control" required>
+                            </div>
+
+                            <!-- Confirm CTA -->
+                            <button type="submit" class="btn btn-primary btn-block btn-lg" id="submitBookingBtn">Confirm Appointment</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Confirmation Dialog (Modal) -->
+    <div class="booking-modal-overlay" id="confirmationModal">
+        <div class="booking-modal-card">
+            <div class="modal-success-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h2>Booking Confirmed!</h2>
+            <p>Your appointment has been successfully scheduled. Here are the booking details:</p>
+            
+            <div class="modal-details-box">
+                <div class="modal-detail-row"><strong>Service:</strong> <span id="confService">N/A</span></div>
+                <div class="modal-detail-row"><strong>Date & Time:</strong> <span id="confDateTime">N/A</span></div>
+                <div class="modal-detail-row"><strong>Client Name:</strong> <span id="confName">N/A</span></div>
+                <div class="modal-detail-row"><strong>Ref Code:</strong> <span id="confRefCode">N/A</span></div>
+            </div>
+            
+            <p class="modal-note">Thank you for choosing Rounak Salon! Please click below to send your details to WhatsApp.</p>
+            <div style="display: flex; gap: 15px; margin-top: 15px;">
+                <button class="btn btn-secondary btn-block" id="closeModalBtn">Done</button>
+                <a class="btn btn-primary btn-block" id="whatsappShareBtn" target="_blank" style="background-color: #25D366; color: #fff; border-color: #25D366; display: flex; justify-content: center; align-items: center; gap: 8px;"><i class="fa-brands fa-whatsapp"></i> Send to WhatsApp</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Client Reviews</span>
+                <h2 class="section-title text-light">Voices of Radiance</h2>
+                <p class="section-desc">Read about the exceptional experiences our guests enjoy at Rounak Beauty Salon.</p>
+            </div>
+            
+            <div class="testimonials-carousel-container">
+                <div class="testimonials-carousel" id="testimonialsCarousel">
+                    
+                    <!-- Review 1 -->
+                    <div class="testimonial-slide active">
+                        <div class="testimonial-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Rounak Salon is an absolute dream! I booked the Couture Balayage and the results are stunning. Sophia is a hair wizard. The ambiance is so luxurious and relaxing."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i class="fa-solid fa-user"></i></div>
+                            <div>
+                                <h5>Melissa K.</h5>
+                                <span>Regular Client</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"I got my bridal makeup done here last month. The Royal Package was worth every penny. The makeup looked flawless under studio lights and lasted for over 12 hours. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i class="fa-solid fa-user"></i></div>
+                            <div>
+                                <h5>Jessica Thorne</h5>
+                                <span>Happy Bride</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"The 24K Gold Radiant Facial was heavenly. My skin has never felt so hydrated and bright. The attention to detail and hygienic standards here are impeccable."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i class="fa-solid fa-user"></i></div>
+                            <div>
+                                <h5>Clara Diaz</h5>
+                                <span>Local Reviewer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Carousel Controls -->
+                <div class="carousel-nav">
+                    <button class="carousel-control-btn" id="prevSlide" aria-label="previous review"><i class="fa-solid fa-chevron-left"></i></button>
+                    <div class="carousel-dots" id="carouselDots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                    </div>
+                    <button class="carousel-control-btn" id="nextSlide" aria-label="next review"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Area (Includes Contact & Leaflet Map) -->
+    <footer id="contact" class="main-footer">
+        <div class="container footer-grid">
+            
+            <!-- Left Info Panel -->
+            <div class="footer-info">
+                <a href="#home" class="footer-logo">
+                    <img src="images/logo.jpg" alt="Rounak Beauty Salon Logo" class="footer-logo-img">
+                    <span class="logo-text"><span class="logo-accent">Rounak</span> Beauty Salon</span>
+                </a>
+                <p class="footer-about">An exclusive sanctuary catering to all beauty and pampering needs. Experience personalized treatments and styling sessions using world-class organic brands.</p>
+                
+                <div class="footer-contacts">
+                    <div class="contact-line">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p>Near Moubhandar Post Office, Moubhandar, Ghatsila, Jharkhand - 832103</p>
+                    </div>
+                    <div class="contact-line">
+                        <i class="fa-solid fa-phone"></i>
+                        <p>+91 82108 06437</p>
+                    </div>
+                    <div class="contact-line">
+                        <i class="fa-brands fa-instagram"></i>
+                        <p><a href="https://www.instagram.com/rounak_beauty_salon?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">@rounak_beauty_salon</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Middle Hours Panel -->
+            <div class="footer-hours">
+                <h3>Salon Hours</h3>
+                <ul class="hours-list">
+                    <li><span>Monday</span> <span>9:00 AM - 8:00 PM</span></li>
+                    <li><span>Tuesday</span> <span>9:00 AM - 8:00 PM</span></li>
+                    <li><span>Wednesday</span> <span>9:00 AM - 8:00 PM</span></li>
+                    <li><span>Thursday</span> <span>9:00 AM - 9:00 PM</span></li>
+                    <li><span>Friday</span> <span>9:00 AM - 9:00 PM</span></li>
+                    <li><span>Saturday</span> <span>9:00 AM - 8:00 PM</span></li>
+                    <li><span>Sunday</span> <span class="closed-label">Closed for Spa Care</span></li>
+                </ul>
+            </div>
+
+            <!-- Right: Interactive Leaflet Map -->
+            <div class="footer-map-container">
+                <h3>Our Location</h3>
+                <p class="map-helper"><i class="fa-solid fa-map-pin"></i> Click marker for direction details</p>
+                <div id="salonMap" class="salon-leaflet-map"></div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-content">
+                <p>&copy; 2026 Rounak Beauty Salon. All rights reserved. Elegant designs by Antigravity.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Leaflet.js Script -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    
+    <!-- Flatpickr Calendar Script -->
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/app.js"></script>
+</body>
+</html>
